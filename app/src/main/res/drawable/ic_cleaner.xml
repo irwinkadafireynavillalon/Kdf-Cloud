@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Magic Broom / Rocket Spark Cleaner -->
+    <path
+        android:pathData="M38,6 L26,18 M38,6 L42,10 L30,22 L26,18 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="26"
+                android:startY="6"
+                android:endX="42"
+                android:endY="22"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#B8860B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Broom Bristles -->
+    <path
+        android:pathData="M26,18 L16,28 C14,30 12,36 10,42 L22,40 C28,38 30,34 30,22 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#E5E4E2"
+        android:fillColor="#242B35" />
+    <path
+        android:pathData="M16,35 L24,31 M13,38 L21,34"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+    <!-- Cleaning Sparks -->
+    <path
+        android:pathData="M8,14 L11,17 M11,14 L8,17 M34,36 L36,38 M36,36 L34,38"
+        android:strokeWidth="2"
+        android:strokeColor="#FFDF00"
+        android:strokeLineCap="round" />
+</vector>

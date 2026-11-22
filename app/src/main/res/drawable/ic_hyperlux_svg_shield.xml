@@ -1,0 +1,158 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer Gold Glow Ring -->
+    <path
+        android:pathData="M100,6 C152,6 194,48 194,100 C194,152 152,194 100,194 C48,194 6,152 6,100 C6,48 48,6 100,6 Z"
+        android:strokeWidth="1.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFDF00" />
+                <item android:offset="0.5" android:color="#E5E4E2" />
+                <item android:offset="1.0" android:color="#B8860B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Royal Crown at Top -->
+    <path
+        android:pathData="M78,42 L84,30 L94,36 L100,24 L106,36 L116,30 L122,42 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="78"
+                android:startY="24"
+                android:endX="122"
+                android:endY="42"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="0.5" android:color="#FFF8DC" />
+                <item android:offset="1.0" android:color="#CF9B00" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Main Heraldic Shield Outer Border (Gilded Gold) -->
+    <path
+        android:pathData="M100,48 C144,48 164,62 164,104 C164,142 128,172 100,186 C72,172 36,142 36,104 C36,62 56,48 100,48 Z"
+        android:strokeWidth="3">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="36"
+                android:startY="48"
+                android:endX="164"
+                android:endY="186"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="0.3" android:color="#FFF5C2" />
+                <item android:offset="0.7" android:color="#D4AF37" />
+                <item android:offset="1.0" android:color="#996515" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="36"
+                android:startY="48"
+                android:endX="164"
+                android:endY="186"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1A202C" />
+                <item android:offset="0.5" android:color="#0D1117" />
+                <item android:offset="1.0" android:color="#05070A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Silver Brushed Shield Plate -->
+    <path
+        android:pathData="M100,56 C138,56 154,68 154,104 C154,136 124,162 100,174 C76,162 46,136 46,104 C46,68 62,56 100,56 Z"
+        android:strokeWidth="1.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="46"
+                android:startY="56"
+                android:endX="154"
+                android:endY="174"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="0.5" android:color="#C0C0C0" />
+                <item android:offset="1.0" android:color="#708090" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="46"
+                android:startY="56"
+                android:endX="154"
+                android:endY="174"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#242B35" />
+                <item android:offset="0.5" android:color="#161B22" />
+                <item android:offset="1.0" android:color="#0D1117" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sacred Geometry Metatron Nodes & Golden Core Rays -->
+    <path
+        android:pathData="M100,72 L120,84 L120,108 L100,120 L80,108 L80,84 Z"
+        android:strokeWidth="1.8"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="80"
+                android:startY="72"
+                android:endX="120"
+                android:endY="120"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFE57F" />
+                <item android:offset="1.0" android:color="#D4AF37" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Star Intersection Lines -->
+    <path
+        android:pathData="M100,72 L100,120 M80,84 L120,108 M80,108 L120,84"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFD700" />
+
+    <!-- Center Light Node -->
+    <path
+        android:pathData="M100,92 A4,4 0 1,1 100,100 A4,4 0 1,1 100,92"
+        android:fillColor="#FFF"
+        android:strokeWidth="1"
+        android:strokeColor="#FFD700" />
+
+    <!-- Alpha (A) Glyph -->
+    <path
+        android:pathData="M76,148 L84,130 L92,148 M78,142 L90,142"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Ampersand (&) Glyph -->
+    <path
+        android:pathData="M98,146 C96,143 96,140 98,138 C100,136 102,136 102,134 C102,132 100,131 99,132 C97,133 97,135 96,136 L94,136 M97,138 L103,146 M103,143 L99,143"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+
+    <!-- Omega (Ω) Glyph -->
+    <path
+        android:pathData="M107,148 L111,148 C110,143 108,138 111,133 C114,129 120,129 123,133 C126,138 124,143 123,148 L127,148"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+</vector>

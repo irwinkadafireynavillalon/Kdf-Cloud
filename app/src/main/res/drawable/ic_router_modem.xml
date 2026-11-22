@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Router Box -->
+    <path
+        android:pathData="M8,26 L40,26 C42,26 43,27 43,29 L43,37 C43,39 42,40 40,40 L8,40 C6,40 5,39 5,37 L5,29 C5,27 6,26 8,26 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="5"
+                android:startY="26"
+                android:endX="43"
+                android:endY="40"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="5"
+                android:startY="26"
+                android:endX="43"
+                android:endY="40"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1A202C" />
+                <item android:offset="1.0" android:color="#0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Antennas -->
+    <path
+        android:pathData="M14,26 L14,10 M34,26 L34,10"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+    <!-- Indicator LEDs -->
+    <path
+        android:pathData="M12,33 A1.5,1.5 0 1,1 12,33 M20,33 A1.5,1.5 0 1,1 20,33 M28,33 A1.5,1.5 0 1,1 28,33"
+        android:fillColor="#10B981" />
+</vector>

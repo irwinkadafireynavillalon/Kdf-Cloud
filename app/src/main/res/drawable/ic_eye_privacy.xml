@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Eye Contour -->
+    <path
+        android:pathData="M6,24 C12,14 36,14 42,24 C36,34 12,34 6,24 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+    <!-- Pupil / Iris -->
+    <path
+        android:pathData="M24,18 A6,6 0 1,1 24,30 A6,6 0 1,1 24,18"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFD700">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="18"
+                android:startY="18"
+                android:endX="30"
+                android:endY="30"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#996515" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Privacy Shield / Slashed Blocker Bar -->
+    <path
+        android:pathData="M10,38 L38,10"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFDF00"
+        android:strokeLineCap="round" />
+</vector>

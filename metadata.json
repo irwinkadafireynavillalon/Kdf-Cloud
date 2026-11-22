@@ -1,0 +1,8 @@
+{
+  "name": "Hyper-LuX A&O",
+  "description": "Suite avanzada de ciberseguridad, defensa en tiempo real, terminal root y optimización con acabados metálicos oro y plata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

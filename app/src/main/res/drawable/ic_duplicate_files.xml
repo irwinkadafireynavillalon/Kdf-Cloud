@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Back Document -->
+    <path
+        android:pathData="M16,8 L36,8 L36,28 L16,28 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#C0C0C0"
+        android:fillColor="#161B22" />
+    <!-- Front Document -->
+    <path
+        android:pathData="M12,14 L32,14 L32,38 L12,38 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="12"
+                android:startY="14"
+                android:endX="32"
+                android:endY="38"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#DAA520" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="12"
+                android:startY="14"
+                android:endX="32"
+                android:endY="38"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#21262D" />
+                <item android:offset="1.0" android:color="#0D1117" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Minus/Delete Badge -->
+    <path
+        android:pathData="M17,26 L27,26"
+        android:strokeWidth="2"
+        android:strokeColor="#FF4444"
+        android:strokeLineCap="round" />
+</vector>

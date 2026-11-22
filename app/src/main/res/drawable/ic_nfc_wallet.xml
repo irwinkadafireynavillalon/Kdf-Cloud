@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Wallet Card Shape -->
+    <path
+        android:pathData="M8,14 L40,14 C42,14 43,15 43,17 L43,33 C43,35 42,36 40,36 L8,36 C6,36 5,35 5,33 L5,17 C5,15 6,14 8,14 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="5"
+                android:startY="14"
+                android:endX="43"
+                android:endY="36"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#B8860B" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="5"
+                android:startY="14"
+                android:endX="43"
+                android:endY="36"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1A202C" />
+                <item android:offset="1.0" android:color="#0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- NFC Contactless Waves -->
+    <path
+        android:pathData="M16,21 C18,23 18,27 16,29 M21,18 C25,22 25,28 21,32"
+        android:strokeWidth="2"
+        android:strokeColor="#FFDF00"
+        android:strokeLineCap="round" />
+    <!-- Lock Clasp -->
+    <path
+        android:pathData="M32,22 L38,22 L38,28 L32,28 Z"
+        android:fillColor="#E5E4E2" />
+</vector>

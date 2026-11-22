@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- WebRTC Peer Connection Nodes -->
+    <path
+        android:pathData="M14,14 L34,14 M14,34 L34,34 M14,14 L14,34 M34,14 L34,34"
+        android:strokeWidth="1.8"
+        android:strokeColor="#C0C0C0"
+        android:strokeLineCap="round" />
+    <!-- Node Endpoints -->
+    <path
+        android:pathData="M14,14 A3,3 0 1,1 14,14 M34,14 A3,3 0 1,1 34,14 M14,34 A3,3 0 1,1 14,34 M34,34 A3,3 0 1,1 34,34"
+        android:fillColor="#FFD700" />
+    <!-- Center Privacy Shield Slashed Lock -->
+    <path
+        android:pathData="M24,8 L38,14 C38,26 31,36 24,42 C17,36 10,26 10,14 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="10"
+                android:startY="8"
+                android:endX="38"
+                android:endY="42"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="8"
+                android:endX="38"
+                android:endY="42"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1F2937" />
+                <item android:offset="1.0" android:color="#0F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- IP / ICE Candidate Blocker Checkmark -->
+    <path
+        android:pathData="M18,24 L22,28 L30,19"
+        android:strokeWidth="2.5"
+        android:strokeColor="#10B981"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

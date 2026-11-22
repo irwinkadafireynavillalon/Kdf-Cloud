@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Smartphone Screen -->
+    <path
+        android:pathData="M8,10 L20,10 C21.5,10 22,11 22,12.5 L22,35.5 C22,37 21.5,38 20,38 L8,38 C6.5,38 6,37 6,35.5 L6,12.5 C6,11 6.5,10 8,10 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#111827" />
+    <!-- Speaker / IoT Google Home Device -->
+    <path
+        android:pathData="M28,18 C28,15 32,12 37,12 C42,12 46,15 46,18 L44,36 C44,37.5 41,38 37,38 C33,38 30,37.5 30,36 Z"
+        android:strokeWidth="1.8">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="28"
+                android:startY="12"
+                android:endX="46"
+                android:endY="38"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Sync link line -->
+    <path
+        android:pathData="M22,24 L28,24"
+        android:strokeWidth="2"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+</vector>

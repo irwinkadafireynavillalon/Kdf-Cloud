@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Shield Container -->
+    <path
+        android:pathData="M24,4 L40,10 C40,24 33,36 24,44 C15,36 8,24 8,10 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="8"
+                android:startY="4"
+                android:endX="40"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- MAC Hex text silhouette segments -->
+    <path
+        android:pathData="M16,20 L32,20 M16,24 L28,24 M16,28 L32,28"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFDF00"
+        android:strokeLineCap="round" />
+</vector>

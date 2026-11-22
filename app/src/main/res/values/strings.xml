@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Hyper-LuX A&amp;O</string>
+    <string name="app_tagline">Escudo de Protección y Ciberdefensa Avanzada</string>
+    <string name="notification_channel_name">Hyper-LuX Protección en Segundo Plano</string>
+    <string name="notification_channel_desc">Mantiene el escudo de seguridad activo en tiempo real</string>
+</resources>

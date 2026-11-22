@@ -1,0 +1,74 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Speedometer Dial Arc -->
+    <path
+        android:pathData="M10,34 C6.5,29.5 5,23.5 7,17.5 C9.5,10.5 16,5.5 24,5 C32,5.5 38.5,10.5 41,17.5 C43,23.5 41.5,29.5 38,34"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="7"
+                android:startY="5"
+                android:endX="41"
+                android:endY="34"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFDF73" />
+                <item android:offset="0.5" android:color="#FFD4AF37" />
+                <item android:offset="1.0" android:color="#FFF8F9FA" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Speedometer Needle -->
+    <path
+        android:pathData="M24,28 L34,18"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="28"
+                android:endX="34"
+                android:endY="18"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFD700" />
+                <item android:offset="1.0" android:color="#FFFF4444" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Center Pivot Jewel -->
+    <path
+        android:pathData="M24,24 A4,4 0 1,1 23.99,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="20"
+                android:startY="20"
+                android:endX="28"
+                android:endY="28"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFDF73" />
+                <item android:offset="1.0" android:color="#FFB8860B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bottom Baseline Track -->
+    <path
+        android:pathData="M14,37 L34,37"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="14"
+                android:startY="37"
+                android:endX="34"
+                android:endY="37"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFE5E4E2" />
+                <item android:offset="1.0" android:color="#FF8A939E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

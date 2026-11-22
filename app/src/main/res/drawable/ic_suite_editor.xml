@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Code Bracket / Customizer Wand -->
+    <path
+        android:pathData="M16,16 L8,24 L16,32 M32,16 L40,24 L32,32"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M27,12 L21,36"
+        android:strokeWidth="2.5"
+        android:strokeColor="#E5E4E2"
+        android:strokeLineCap="round" />
+    <!-- Mini Edit Sparkle -->
+    <path
+        android:pathData="M38,8 L40,10 L38,12 L36,10 Z"
+        android:fillColor="#FFDF00" />
+</vector>

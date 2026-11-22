@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Double Pentagon Shield -->
+    <path
+        android:pathData="M24,4 L42,12 L42,26 C42,36 34,42 24,45 C14,42 6,36 6,26 L6,12 L24,4 Z"
+        android:strokeWidth="2.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="6"
+                android:startY="4"
+                android:endX="42"
+                android:endY="45"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFDF73" />
+                <item android:offset="0.5" android:color="#D4AF37" />
+                <item android:offset="1.0" android:color="#B8860B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Defense Core Matrix -->
+    <path
+        android:pathData="M24,14 L34,18 L34,26 C34,31 30,34 24,36 C18,34 14,31 14,26 L14,18 L24,14 Z"
+        android:fillColor="#E5E4E2" />
+    <path
+        android:pathData="M24,20 L24,28 M20,24 L28,24"
+        android:strokeWidth="2"
+        android:strokeColor="#0A0D14"
+        android:strokeLineCap="round" />
+</vector>

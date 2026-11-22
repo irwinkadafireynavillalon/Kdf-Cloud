@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 4-pointed Star Spark -->
+    <path
+        android:pathData="M24,4 C24,15 28,19 40,24 C28,29 24,33 24,44 C24,33 20,29 8,24 C20,19 24,15 24,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="8"
+                android:startY="4"
+                android:endX="40"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFF8DC" />
+                <item android:offset="0.5" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#DAA520" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Secondary small spark -->
+    <path
+        android:pathData="M38,6 C38,10 39,11 43,13 C39,15 38,16 38,20 C38,16 37,15 33,13 C37,11 38,10 38,6 Z"
+        android:fillColor="#E5E4E2" />
+</vector>

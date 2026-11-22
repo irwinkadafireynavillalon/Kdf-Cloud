@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M24,4 L40,10 C40,24 33,36 24,44 C15,36 8,24 8,10 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="8"
+                android:startY="4"
+                android:endX="40"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Radar concentric circles -->
+    <path
+        android:pathData="M24,18 A6,6 0 1,1 24,30 A6,6 0 1,1 24,18"
+        android:strokeWidth="1.5"
+        android:strokeColor="#C0C0C0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M24,22 A2,2 0 1,1 24,26 A2,2 0 1,1 24,22"
+        android:fillColor="#FFD700" />
+    <!-- Radar beam -->
+    <path
+        android:pathData="M24,24 L34,16"
+        android:strokeWidth="2"
+        android:strokeColor="#FFDF00"
+        android:strokeLineCap="round" />
+</vector>

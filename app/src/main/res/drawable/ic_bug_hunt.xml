@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Bug Body -->
+    <path
+        android:pathData="M24,18 C19,18 16,22 16,28 C16,35 19,38 24,38 C29,38 32,35 32,28 C32,22 29,18 24,18 Z"
+        android:strokeWidth="1.8">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="16"
+                android:startY="18"
+                android:endX="32"
+                android:endY="38"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="16"
+                android:startY="18"
+                android:endX="32"
+                android:endY="38"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2A1B1B" />
+                <item android:offset="1.0" android:color="#1A0D0D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bug Head -->
+    <path
+        android:pathData="M20,16 C20,13.5 21.8,11.5 24,11.5 C26.2,11.5 28,13.5 28,16 Z"
+        android:fillColor="#E5E4E2" />
+    <!-- Antennas -->
+    <path
+        android:pathData="M21,12 L17,8 M27,12 L31,8"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+    <!-- Legs -->
+    <path
+        android:pathData="M16,24 L10,22 M32,24 L38,22 M16,30 L9,32 M32,30 L39,32 M17,35 L12,39 M31,35 L36,39"
+        android:strokeWidth="1.8"
+        android:strokeColor="#C0C0C0"
+        android:strokeLineCap="round" />
+    <!-- Crosshairs Target -->
+    <path
+        android:pathData="M24,6 L24,10 M24,39 L24,43 M5,28 L9,28 M39,28 L43,28"
+        android:strokeWidth="2"
+        android:strokeColor="#FF4444"
+        android:strokeLineCap="round" />
+</vector>

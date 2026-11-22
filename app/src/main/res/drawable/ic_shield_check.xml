@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer Shield Border -->
+    <path
+        android:pathData="M24,4 L40,10 C40,24 33,36 24,44 C15,36 8,24 8,10 Z"
+        android:strokeWidth="2.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="8"
+                android:startY="4"
+                android:endX="40"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="0.5" android:color="#FFF8DC" />
+                <item android:offset="1.0" android:color="#B8860B" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="8"
+                android:startY="4"
+                android:endX="40"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1A222D" />
+                <item android:offset="1.0" android:color="#0A0E14" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Checkmark in Metallic Silver/Gold -->
+    <path
+        android:pathData="M17,23 L22,28 L32,18"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFDF00"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

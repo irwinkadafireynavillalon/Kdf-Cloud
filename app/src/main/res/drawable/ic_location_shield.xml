@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Map Pin with Shield -->
+    <path
+        android:pathData="M24,4 C16.5,4 10.5,10 10.5,17.5 C10.5,27.5 24,42 24,42 C24,42 37.5,27.5 37.5,17.5 C37.5,10 31.5,4 24,4 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="10.5"
+                android:startY="4"
+                android:endX="37.5"
+                android:endY="42"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" />
+                <item android:offset="1.0" android:color="#E5E4E2" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10.5"
+                android:startY="4"
+                android:endX="37.5"
+                android:endY="42"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#21262D" />
+                <item android:offset="1.0" android:color="#0D1117" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Center Dot -->
+    <path
+        android:pathData="M24,14 A4,4 0 1,1 24,22 A4,4 0 1,1 24,14"
+        android:fillColor="#FFD700" />
+</vector>

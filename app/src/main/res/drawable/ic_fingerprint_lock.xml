@@ -1,0 +1,78 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer Shield / Lock Arch -->
+    <path
+        android:pathData="M24,4 C14.5,4 7,11.5 7,21 L7,25 C7,34.5 14.5,42 24,44 C33.5,42 41,34.5 41,25 L41,21 C41,11.5 33.5,4 24,4 Z"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="7"
+                android:startY="4"
+                android:endX="41"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFDF73" />
+                <item android:offset="0.5" android:color="#FFD4AF37" />
+                <item android:offset="1.0" android:color="#FFB8860B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Fingerprint Arcs in Platinum / Silver -->
+    <path
+        android:pathData="M24,14 C18.5,14 14,18.5 14,24 M34,24 C34,18.5 29.5,14 24,14"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="14"
+                android:startY="14"
+                android:endX="34"
+                android:endY="24"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFF8F9FA" />
+                <item android:offset="1.0" android:color="#FFC0C0C0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M24,19 C21.2,19 19,21.2 19,24 L19,30 C19,32.8 21.2,35 24,35 C26.8,35 29,32.8 29,30 L29,24 C29,21.2 26.8,19 24,19 Z"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="19"
+                android:startY="19"
+                android:endX="29"
+                android:endY="35"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFD700" />
+                <item android:offset="1.0" android:color="#FFF8F9FA" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Keyhole / Core Sensor Core -->
+    <path
+        android:pathData="M24,24 L24,28"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="24"
+                android:endX="24"
+                android:endY="28"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFDF73" />
+                <item android:offset="1.0" android:color="#FFB8860B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
